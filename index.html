@@ -17,104 +17,128 @@
 <body>
 
 <h1>Política de privacidad de NavigAvion</h1>
-<p class="muted">Última actualización: 21 de diciembre de 2026 · <a href="#en">English version below</a></p>
+<p class="muted">Última actualización: 22 de diciembre de 2026 · <a href="#en">English version below</a></p>
 
-<p>NavigAvion es una app de seguimiento de aviones en tiempo real. Está pensada para funcionar sin cuenta, sin publicidad y sin recopilar datos personales. Esta política explica qué datos usa la app, para qué y con quién se comparten.</p>
+<p>NavigAvion es una app de seguimiento de aviones en tiempo real. Funciona sin cuenta, sin publicidad y sin servidores propios. Esta política explica qué datos usa la app, para qué, con qué base legal y quién los recibe.</p>
 
 <h2>1. Quién es el responsable</h2>
-<p>El desarrollador de NavigAvion. Contacto: <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>.</p>
+<p>Jose Rodriguez Perez (España), desarrollador de NavigAvion. Contacto para cualquier asunto de privacidad: <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>.</p>
 
 <h2>2. Ubicación</h2>
 <ul>
-  <li>Si das permiso, la app usa la ubicación del móvil para mostrar y avisarte de los aviones que pasan cerca de ti, también en segundo plano si activas «Avisos con la app cerrada».</li>
-  <li><strong>Tu ubicación se guarda solo en tu móvil.</strong> No tenemos servidores y no la recibimos.</li>
-  <li>Para pedir los aviones de tu zona, la app envía a los servicios de datos de vuelo (ver punto 4) un área aproximada alrededor de tu posición, sin ningún dato que te identifique.</li>
-  <li>Puedes usar la app sin dar tu ubicación, vigilando solo zonas que elijas en el mapa.</li>
+  <li><strong>Para qué:</strong> si das permiso, la app usa la ubicación del móvil para mostrar y avisarte de los aviones que pasan cerca de ti, también en segundo plano (con la app cerrada o sin usar) si activas «Avisos con la app cerrada».</li>
+  <li><strong>Tu posición exacta se queda en tu móvil.</strong> Las distancias, las direcciones y los avisos se calculan en él. El desarrollador no la recibe.</li>
+  <li><strong>Qué sale del móvil:</strong> para pedir los aviones, la app envía a The OpenSky Network o a adsb.lol la zona que hay que consultar. Desde la versión 1.1, el centro de esa zona se redondea a una cuadrícula de unos 5 km, de modo que el servicio no recibe tu punto exacto. <strong>La versión 1.0 centraba la zona en tu posición sin redondearla</strong>, por lo que esos servicios podían deducirla: si la usas, actualiza la app.</li>
+  <li>Para escribir el nombre de tu municipio, la app usa el buscador de lugares de Android, que normalmente presta Google. Desde la versión 1.1 recibe una zona de unos 2 km; en la 1.0 recibía tu posición.</li>
+  <li>Las zonas que eliges en el mapa se consultan igual que tu ubicación: desde la versión 1.1, redondeadas.</li>
+  <li>Puedes usar la app sin dar tu ubicación, vigilando solo zonas que elijas en el mapa, y quitar el permiso cuando quieras en los ajustes de Android.</li>
 </ul>
 
 <h2>3. Datos que se guardan en tu móvil</h2>
-<p>Ajustes, zonas vigiladas, historial de avisos, tu colección de cromos y récords, y copias temporales de datos públicos de vuelos y aeropuertos. Si introduces una cuenta propia de OpenSky, sus credenciales también se guardan solo en el móvil y se usan únicamente para consultar OpenSky. Todo se borra al desinstalar la app o borrar sus datos desde los ajustes de Android.</p>
+<p>Tu última posición, ajustes, zonas vigiladas, historial de avisos, tu colección de cromos y récords, y copias temporales de datos públicos de vuelos y aeropuertos. Si introduces una cuenta propia de OpenSky, sus credenciales también se guardan solo en el móvil y se usan únicamente para consultar OpenSky. Todo se borra del móvil al desinstalar la app o borrar sus datos desde los ajustes de Android.</p>
+<p><strong>Copia de seguridad de Google:</strong> si la tienes activada en tu móvil, Android guarda en tu cuenta de Google los ajustes, las zonas vigiladas, el historial de avisos y la colección, para recuperarlos al cambiar de móvil. No incluye la cuenta de OpenSky ni, desde la versión 1.1, tu última posición. Puedes desactivarla o borrarla en los ajustes de Google de tu móvil.</p>
 
-<h2>4. Servicios externos que usa la app</h2>
+<h2>4. Quién recibe datos</h2>
 <ul>
-  <li><strong>The OpenSky Network</strong> y <strong>adsb.lol</strong>: posiciones de aviones en tiempo real (reciben el área consultada).</li>
-  <li><strong>adsbdb</strong>: datos de rutas y aeronaves (recibe el indicativo o el código del avión consultado).</li>
+  <li><strong>The OpenSky Network</strong> (Suiza) y <strong>adsb.lol</strong>: posiciones de aviones en tiempo real. Reciben la zona consultada (ver punto 2). Si usas tu propia cuenta de OpenSky, la consulta va asociada a ella.</li>
+  <li><strong>adsbdb</strong>: datos de rutas. Recibe el indicativo o el código del avión consultado.</li>
   <li><strong>Virtual Radar Server standing data</strong> (a través de jsDelivr y GitHub): base pública de rutas y aeropuertos.</li>
-  <li><strong>Teselas de relieve de AWS (Terrain Tiles)</strong>: altura del terreno para calcular si un avión es visible.</li>
-  <li><strong>Firebase Crashlytics</strong> (Google): si la app se cierra por un error, envía un informe técnico del fallo (qué falló, versión de la app, modelo y versión de Android, y un identificador aleatorio de instalación). No incluye tu ubicación ni datos personales y solo se usa para corregir errores.</li>
-  <li><strong>Google Maps</strong> y <strong>Google Play</strong>: el mapa y, en algún momento, la petición de valoración. Google trata los datos según su propia <a href="https://policies.google.com/privacy">política de privacidad</a>.</li>
+  <li><strong>Teselas de relieve de AWS (Terrain Tiles)</strong>: altura del terreno para calcular si un avión es visible. Reciben qué cuadrados del mapa se descargan, de decenas de kilómetros de lado.</li>
+  <li><strong>Firebase Crashlytics</strong> (Google): si la app falla, envía un informe técnico (qué falló, versión de la app, modelo y versión de Android, datos de la sesión y un identificador aleatorio de instalación). La app no añade tu ubicación, tu nombre ni tu correo.</li>
+  <li><strong>Google Maps</strong>: muestra el mapa y recibe la parte del mapa que estás viendo y datos técnicos del móvil. <strong>Google Play</strong>: gestiona la instalación y la petición de valoración. Google trata estos datos según su propia <a href="https://policies.google.com/privacy">política de privacidad</a>.</li>
 </ul>
-<p>Estos servicios reciben, como cualquier conexión a internet, la dirección IP del móvil. NavigAvion no les envía tu nombre, correo ni ningún identificador personal.</p>
+<p>Todos estos servicios reciben, como en cualquier conexión a internet, la dirección IP del móvil. NavigAvion no les envía tu nombre ni tu correo. Los datos no se venden ni se usan para publicidad.</p>
+<p><strong>Fuera del Espacio Económico Europeo:</strong> algunos de estos servicios tratan datos en otros países. Suiza cuenta con una decisión de adecuación de la Comisión Europea. Google, Amazon Web Services y GitHub pueden tratar datos en Estados Unidos, con las garantías que describen en sus propias políticas (Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo).</p>
 
-<h2>5. Lo que la app no hace</h2>
+<h2>5. Base legal</h2>
 <ul>
-  <li>No pide crear una cuenta.</li>
-  <li>No muestra publicidad ni usa herramientas de analítica o seguimiento publicitario. Solo envía informes de errores (ver Crashlytics).</li>
-  <li>No vende ni comparte datos personales con terceros.</li>
+  <li><strong>Ubicación:</strong> tu consentimiento, que das con el permiso de Android y puedes retirar en cualquier momento. Retirarlo no afecta a lo hecho antes.</li>
+  <li><strong>Consultas de vuelos, mapa y zonas elegidas:</strong> son necesarias para prestarte el servicio que pides al usar la app.</li>
+  <li><strong>Informes de errores y comentarios:</strong> el interés legítimo en corregir fallos y responderte. Puedes oponerte escribiendo a la dirección de contacto.</li>
 </ul>
 
-<h2>6. Notificaciones</h2>
-<p>Los avisos de aviones, emergencias, zonas, cromos y logros se generan en el propio móvil. Puedes desactivarlos en los ajustes de la app o de Android.</p>
+<h2>6. Cuánto tiempo se conservan</h2>
+<ul>
+  <li>En tu móvil: hasta que borres los datos o desinstales la app.</li>
+  <li>Informes de errores: Google los conserva 90 días.</li>
+  <li>Servicios de datos de vuelo: guardan registros técnicos de las consultas según sus propias normas. adsb.lol indica que puede conservarlos hasta alrededor de un año.</li>
+  <li>Correos de comentarios: el tiempo necesario para atenderlos. Puedes pedir que se borren.</li>
+</ul>
 
 <h2>7. Comentarios</h2>
 <p>Si usas «Enviar comentarios», se abre tu app de correo con un mensaje que incluye la versión de NavigAvion y el modelo de tu móvil. Solo se envía si tú lo mandas, y se usa únicamente para responderte y mejorar la app.</p>
 
-<h2>8. Menores</h2>
-<p>La app no está dirigida a menores de 13 años y no recopila datos de nadie a sabiendas.</p>
+<h2>8. Tus derechos</h2>
+<p>Puedes pedir el acceso, la rectificación, la supresión, la limitación o la portabilidad de tus datos, y oponerte a su uso, escribiendo a <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>. La respuesta llegará en el plazo máximo de un mes. Ten en cuenta que casi todo está solo en tu móvil y que los informes de errores no llevan tu nombre, por lo que puede que no sea posible saber cuáles son tuyos. Si crees que tus datos no se han tratado bien, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es">www.aepd.es</a>) o ante la autoridad de tu país.</p>
 
-<h2>9. Tus derechos y cambios en esta política</h2>
-<p>Salvo los informes de errores, que Google conserva un máximo de 90 días, no guardamos datos tuyos fuera de tu móvil: tú controlas toda la información. Para cualquier duda o solicitud, escribe a <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>. Si esta política cambia, se actualizará esta página con su nueva fecha.</p>
+<h2>9. Menores</h2>
+<p>La app no está dirigida a menores de 14 años. Si eres menor de esa edad, necesitas el permiso de tu padre, madre o tutor para usarla con tu ubicación.</p>
+
+<h2>10. Cambios en esta política</h2>
+<p>Si esta política cambia, se actualizará esta página con su nueva fecha.</p>
 
 <hr id="en">
 
 <h1>NavigAvion privacy policy</h1>
-<p class="muted">Last updated: December 21, 2026</p>
+<p class="muted">Last updated: December 22, 2026</p>
 
-<p>NavigAvion is a real-time flight tracking app. It is designed to work without an account, without ads and without collecting personal data. This policy explains what data the app uses, why, and who it is shared with.</p>
+<p>NavigAvion is a real-time flight tracking app. It works without an account, without ads and without servers of its own. This policy explains what data the app uses, why, on what legal basis and who receives it.</p>
 
 <h2>1. Who is responsible</h2>
-<p>The developer of NavigAvion. Contact: <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>.</p>
+<p>Jose Rodriguez Perez (Spain), developer of NavigAvion. Contact for any privacy matter: <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>.</p>
 
 <h2>2. Location</h2>
 <ul>
-  <li>If you grant permission, the app uses your device location to show and alert you about aircraft passing near you, including in the background if you turn on "Alerts with the app closed".</li>
-  <li><strong>Your location is stored only on your device.</strong> We have no servers and never receive it.</li>
-  <li>To fetch aircraft in your area, the app sends the flight data services (see section 4) an approximate area around your position, with no data that identifies you.</li>
-  <li>You can use the app without sharing your location by watching only areas you pick on the map.</li>
+  <li><strong>Why:</strong> if you grant permission, the app uses your device location to show and alert you about aircraft passing near you, including in the background (when the app is closed or not in use) if you turn on "Alerts with the app closed".</li>
+  <li><strong>Your exact position stays on your device.</strong> Distances, directions and alerts are calculated there. The developer does not receive it.</li>
+  <li><strong>What leaves the device:</strong> to fetch aircraft, the app sends The OpenSky Network or adsb.lol the area to query. Since version 1.1, the centre of that area is rounded to a grid of about 5 km, so the service does not receive your exact point. <strong>Version 1.0 centred the area on your position without rounding</strong>, so those services could work it out: if you use it, please update the app.</li>
+  <li>To show the name of your town, the app uses Android's place lookup, usually provided by Google. Since version 1.1 it receives an area of about 2 km; in 1.0 it received your position.</li>
+  <li>Areas you pick on the map are queried in the same way as your location: rounded since version 1.1.</li>
+  <li>You can use the app without sharing your location by watching only areas you pick on the map, and remove the permission at any time in Android settings.</li>
 </ul>
 
 <h2>3. Data stored on your device</h2>
-<p>Settings, watched areas, alert history, your card collection and records, and temporary copies of public flight and airport data. If you enter your own OpenSky account, its credentials are also stored only on the device and used solely to query OpenSky. Everything is deleted when you uninstall the app or clear its data in Android settings.</p>
+<p>Your last position, settings, watched areas, alert history, your card collection and records, and temporary copies of public flight and airport data. If you enter your own OpenSky account, its credentials are also stored only on the device and used solely to query OpenSky. Everything is deleted from the device when you uninstall the app or clear its data in Android settings.</p>
+<p><strong>Google backup:</strong> if it is turned on, Android saves the settings, watched areas, alert history and collection to your Google account so you can restore them on a new phone. It does not include the OpenSky account or, since version 1.1, your last position. You can turn it off or delete it in your phone's Google settings.</p>
 
-<h2>4. External services used by the app</h2>
+<h2>4. Who receives data</h2>
 <ul>
-  <li><strong>The OpenSky Network</strong> and <strong>adsb.lol</strong>: real-time aircraft positions (they receive the queried area).</li>
-  <li><strong>adsbdb</strong>: route and aircraft data (it receives the callsign or code of the queried aircraft).</li>
+  <li><strong>The OpenSky Network</strong> (Switzerland) and <strong>adsb.lol</strong>: real-time aircraft positions. They receive the queried area (see section 2). If you use your own OpenSky account, the query is linked to it.</li>
+  <li><strong>adsbdb</strong>: route data. It receives the callsign or code of the queried aircraft.</li>
   <li><strong>Virtual Radar Server standing data</strong> (via jsDelivr and GitHub): public route and airport database.</li>
-  <li><strong>AWS Terrain Tiles</strong>: ground elevation to estimate whether an aircraft is visible.</li>
-  <li><strong>Firebase Crashlytics</strong> (Google): if the app crashes, it sends a technical crash report (what failed, app version, device model and Android version, and a random installation identifier). It contains no location or personal data and is used only to fix bugs.</li>
-  <li><strong>Google Maps</strong> and <strong>Google Play</strong>: the map and, at some point, the rating request. Google processes data under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
+  <li><strong>AWS Terrain Tiles</strong>: ground elevation to estimate whether an aircraft is visible. They receive which map squares are downloaded, each tens of kilometres wide.</li>
+  <li><strong>Firebase Crashlytics</strong> (Google): if the app fails, it sends a technical report (what failed, app version, device model and Android version, session data and a random installation identifier). The app does not add your location, name or email.</li>
+  <li><strong>Google Maps</strong>: shows the map and receives the part of the map you are viewing and technical device data. <strong>Google Play</strong>: handles installation and the rating request. Google processes this data under its own <a href="https://policies.google.com/privacy">privacy policy</a>.</li>
 </ul>
-<p>Like any internet connection, these services receive your device's IP address. NavigAvion does not send them your name, email or any personal identifier.</p>
+<p>Like any internet connection, all these services receive your device's IP address. NavigAvion does not send them your name or email. Data is not sold or used for advertising.</p>
+<p><strong>Outside the European Economic Area:</strong> some of these services process data in other countries. Switzerland has an adequacy decision from the European Commission. Google, Amazon Web Services and GitHub may process data in the United States, under the safeguards described in their own policies (EU-US Data Privacy Framework or standard contractual clauses).</p>
 
-<h2>5. What the app does not do</h2>
+<h2>5. Legal basis</h2>
 <ul>
-  <li>It does not require an account.</li>
-  <li>It shows no ads and uses no analytics or ad tracking tools. It only sends crash reports (see Crashlytics).</li>
-  <li>It does not sell or share personal data with third parties.</li>
+  <li><strong>Location:</strong> your consent, given through the Android permission, which you can withdraw at any time. Withdrawal does not affect earlier use.</li>
+  <li><strong>Flight queries, map and chosen areas:</strong> needed to provide the service you request by using the app.</li>
+  <li><strong>Crash reports and feedback:</strong> the legitimate interest in fixing faults and replying to you. You can object by writing to the contact address.</li>
 </ul>
 
-<h2>6. Notifications</h2>
-<p>Alerts about aircraft, emergencies, areas, cards and achievements are generated on the device. You can turn them off in the app or in Android settings.</p>
+<h2>6. How long data is kept</h2>
+<ul>
+  <li>On your device: until you clear the data or uninstall the app.</li>
+  <li>Crash reports: Google keeps them for 90 days.</li>
+  <li>Flight data services: they keep technical logs of queries under their own rules. adsb.lol states it may keep them for up to about a year.</li>
+  <li>Feedback emails: as long as needed to handle them. You can ask for them to be deleted.</li>
+</ul>
 
 <h2>7. Feedback</h2>
 <p>If you use "Send feedback", your email app opens with a message that includes the NavigAvion version and your device model. It is only sent if you send it, and it is used only to reply to you and improve the app.</p>
 
-<h2>8. Children</h2>
-<p>The app is not directed at children under 13 and does not knowingly collect data from anyone.</p>
+<h2>8. Your rights</h2>
+<p>You can request access, rectification, erasure, restriction or portability of your data, and object to its use, by writing to <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>. You will get a reply within one month at most. Bear in mind that almost everything is only on your device and that crash reports do not carry your name, so it may not be possible to tell which ones are yours. If you think your data has not been handled properly, you can complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es">www.aepd.es</a>) or to the authority in your country.</p>
 
-<h2>9. Your rights and changes to this policy</h2>
-<p>Apart from crash reports, which Google keeps for up to 90 days, we keep no data about you outside your device: you control all the information. For any question or request, write to <a href="mailto:developfrik@gmail.com">developfrik@gmail.com</a>. If this policy changes, this page will be updated with its new date.</p>
+<h2>9. Children</h2>
+<p>The app is not directed at children under 14. If you are younger, you need permission from your parent or guardian to use it with your location.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, this page will be updated with its new date.</p>
 
 </body>
 </html>
